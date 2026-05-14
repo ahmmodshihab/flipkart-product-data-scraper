@@ -1,0 +1,33 @@
+# Virtual Environment
+e_env/
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+*.log
+
+# Output files
+output/
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Playwright browsers
+playwright/.local-browsers/
