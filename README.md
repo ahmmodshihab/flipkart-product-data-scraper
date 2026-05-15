@@ -159,7 +159,7 @@ https://www.flipkart.com/robots.txt
 ## 👤 Author
 
 **Ashfiq Ahmmod Shihab**
-- Email: ashfiqahmmod@email.com
+- Email: ashfiqahmmod@gmail.com
 
 ---
 
